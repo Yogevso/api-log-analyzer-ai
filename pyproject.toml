@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "api-log-analyzer-ai"
+version = "0.1.0"
+description = "AI-assisted developer tool that analyzes API failures, test outputs, and logs to identify likely root causes and suggest actionable fixes."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Yogev Solomon"}
+]
+keywords = ["api", "debugging", "ai", "log-analyzer", "developer-tools"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Debuggers",
+    "Topic :: Software Development :: Testing",
+]
+dependencies = [
+    "openai>=1.0.0",
+    "click>=8.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+]
+
+[project.scripts]
+analyze-failure = "api_log_analyzer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["api_log_analyzer*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
