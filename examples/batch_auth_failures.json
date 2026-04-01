@@ -1,0 +1,28 @@
+{
+  "failures": [
+    {
+      "test_name": "GET /api/users - list all users",
+      "expected": { "status_code": 200 },
+      "actual": {
+        "status_code": 403,
+        "body": { "error": "forbidden", "message": "Insufficient permissions" }
+      }
+    },
+    {
+      "test_name": "GET /api/orders - list orders",
+      "expected": { "status_code": 200 },
+      "actual": {
+        "status_code": 403,
+        "body": { "error": "forbidden", "message": "Insufficient permissions" }
+      }
+    },
+    {
+      "test_name": "POST /api/items - create item",
+      "expected": { "status_code": 201 },
+      "actual": {
+        "status_code": 403,
+        "body": { "error": "forbidden", "message": "Insufficient permissions" }
+      }
+    }
+  ]
+}

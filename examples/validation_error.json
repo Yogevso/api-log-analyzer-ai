@@ -1,0 +1,15 @@
+{
+  "test_name": "POST /api/orders - should create order",
+  "expected": {
+    "status_code": 201
+  },
+  "actual": {
+    "status_code": 422,
+    "body": {
+      "errors": [
+        {"field": "quantity", "message": "must be a positive integer"},
+        {"field": "product_id", "message": "is required"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "test_name": "GET /api/profile - should return user profile",
+  "expected": {
+    "status_code": 200
+  },
+  "actual": {
+    "status_code": 401,
+    "body": {
+      "error": "unauthorized",
+      "message": "Missing or invalid Authorization header"
+    },
+    "headers": {
+      "www-authenticate": "Bearer"
+    }
+  }
+}

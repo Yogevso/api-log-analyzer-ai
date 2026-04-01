@@ -1,0 +1,32 @@
+{
+  "failures": [
+    {
+      "test_name": "GET /api/users - list users",
+      "expected": { "status_code": 200 },
+      "actual": {
+        "status_code": 500,
+        "body": { "error": "Internal Server Error" }
+      }
+    },
+    {
+      "test_name": "GET /api/products - list products",
+      "expected": { "status_code": 200 },
+      "actual": {
+        "status_code": 500,
+        "body": { "error": "Internal Server Error" }
+      }
+    },
+    {
+      "test_name": "POST /api/orders - create order",
+      "expected": { "status_code": 201 },
+      "actual": {
+        "status_code": 422,
+        "body": {
+          "errors": [
+            { "field": "product_id", "message": "product not found" }
+          ]
+        }
+      }
+    }
+  ]
+}

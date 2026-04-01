@@ -1,0 +1,16 @@
+{
+  "failures": [
+    {
+      "test_name": "GET /api/items - status code mismatch",
+      "expected": {
+        "status_code": 200
+      },
+      "actual": {
+        "status_code": 500,
+        "body": {
+          "error": "Internal Server Error"
+        }
+      }
+    }
+  ]
+}
