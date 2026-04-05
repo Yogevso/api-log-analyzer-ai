@@ -1,4 +1,6 @@
-# api-log-analyzer-ai
+# API Log Analyzer AI
+
+> **Part of the [Orchestrix Platform](https://github.com/Yogevso/Orchestrix-Platform)** — the AI-powered debugging layer for API failure analysis.
 
 [![CI](https://github.com/Yogevso/api-log-analyzer-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/Yogevso/api-log-analyzer-ai/actions/workflows/ci.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
